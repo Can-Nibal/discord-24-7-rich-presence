@@ -65,5 +65,5 @@ client
   .catch(() =>
     console.error("❌ Invalid or missing token. Check your .env file.")
   );
-const http = require( 'http');
-https.createServer((req, res) => res.
+const http = require('http');
+http.createServer((req, res) => res.end('Alive')).listen(process.env.PORT || 3000);
