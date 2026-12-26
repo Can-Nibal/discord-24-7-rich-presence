@@ -19,11 +19,7 @@ smallImageText: ""
 url: "https://www.youtube.com/@nexoscreator"
 
 # Activity Buttons (optional)
-buttons:
-  - name: ""
-    url: ""
-  - name: ""
-    url: ""
+buttons: []
 
 # Activity Custom status
 custom_status: ""
